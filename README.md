@@ -1,4 +1,4 @@
-# Breast Cancer Real-Time Risk Scoring Platform (Tier-1 Demo)
+# Breast Cancer Real-Time Risk Scoring Platform
 
 This project builds an end-to-end streaming analytics system that:
 - replays (simulates) ingestion of breast tumor measurements (WDBC),
