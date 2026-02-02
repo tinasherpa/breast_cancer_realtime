@@ -1,0 +1,16 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# ML artifacts
+*.joblib
+*.pkl
+
+# Env / secrets
+.env
+
+# OS
+.DS_Store
+
