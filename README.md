@@ -1,12 +1,15 @@
 # Breast Cancer Real-Time Risk Scoring Platform
 
 This project builds an end-to-end streaming analytics system that:
-- replays (simulates) ingestion of breast tumor measurements (WDBC),
+- replays (simulates) ingestion of breast tumor measurements from the Wisconsin Diagnostic Breast Cancer,
 - scores malignancy risk with a trained ML model,
 - writes predictions + alerts to Postgres,
 - supports dashboards/monitoring.
 
-**Note:** WDBC is not a live clinical feed. This uses a *replay harness* to emulate streaming ingestion for production-style pipeline development.
+**Data Source:**
+The WDBC dataset is sourced from the UCI Machine Learning Repository.
+
+**Note:** The WDBC dataset is not a live clinical feed. This uses a *replay harness* to emulate streaming ingestion for production-style pipeline development.
 
 ## Quickstart
 1) Start infra:
