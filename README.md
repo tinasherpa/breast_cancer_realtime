@@ -1,7 +1,7 @@
 # Breast Cancer Real-Time Risk Scoring Platform
 
 This project builds an end-to-end streaming analytics system that:
-- replays (simulates) ingestion of breast tumor measurements from the Wisconsin Diagnostic Breast Cancer,
+- replays (simulates) ingestion of breast tumor measurements from the Wisconsin Diagnostic Breast Cancer dataset,
 - scores malignancy risk with a trained ML model,
 - writes predictions + alerts to Postgres,
 - supports dashboards/monitoring.
