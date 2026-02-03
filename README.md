@@ -6,7 +6,7 @@ This project builds an end-to-end streaming analytics system that:
 - writes predictions + alerts to Postgres,
 - supports dashboards/monitoring.
 
-**Note:** WDBC is not a live clinical feed. We use a *replay harness* to emulate streaming ingestion for production-style pipeline development.
+**Note:** WDBC is not a live clinical feed. This uses a *replay harness* to emulate streaming ingestion for production-style pipeline development.
 
 ## Quickstart
 1) Start infra:
